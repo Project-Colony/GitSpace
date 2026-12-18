@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.3](https://github.com/Project-Colony/GitSpace/compare/v0.2.2...v0.2.3) (2026-12-18)
+
+
+### Fixes
+
+* **deps:** bump the cargo-minor group with 32 updates ([#61](https://github.com/Project-Colony/GitSpace/issues/61)) ([5949261](https://github.com/Project-Colony/GitSpace/commit/59492611a50bd75c6241b55db644cb26eaac08b4))
+
 ## [0.2.2](https://github.com/Project-Colony/GitSpace/compare/v0.2.1...v0.2.2) (2026-12-12)
 
 
