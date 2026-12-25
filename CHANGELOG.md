@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.3](https://github.com/Project-Colony/GitSpace/compare/v0.2.2...v0.2.3) (2026-12-25)
+
+
+### Fixes
+
+* **deps:** bump the cargo-minor group with 25 updates ([#63](https://github.com/Project-Colony/GitSpace/issues/63)) ([25e7cb3](https://github.com/Project-Colony/GitSpace/commit/25e7cb3612fa3d38376af7b15db06c59f400bbbe))
+* **deps:** bump the cargo-minor group with 32 updates ([#61](https://github.com/Project-Colony/GitSpace/issues/61)) ([5949261](https://github.com/Project-Colony/GitSpace/commit/59492611a50bd75c6241b55db644cb26eaac08b4))
+* **deps:** bump unicode-width from 0.1.14 to 0.2.3 ([#55](https://github.com/Project-Colony/GitSpace/issues/55)) ([1d18d82](https://github.com/Project-Colony/GitSpace/commit/1d18d82cbded6b3a30f461ef29f3fad8af8ec524))
+
 ## [0.2.2](https://github.com/Project-Colony/GitSpace/compare/v0.2.1...v0.2.2) (2026-12-12)
 
 
