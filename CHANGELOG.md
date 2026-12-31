@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.4](https://github.com/Project-Colony/GitSpace/compare/v0.2.3...v0.2.4) (2026-12-31)
+
+
+### Fixes
+
+* **deps:** bump windows-registry from 0.6.1 to 0.101.0 ([#65](https://github.com/Project-Colony/GitSpace/issues/65)) ([78d75f8](https://github.com/Project-Colony/GitSpace/commit/78d75f810f6b22686c18a1041d9a2bce16abdac0))
+* **deps:** bump windows-sys from 0.52.0 to 0.59.0 ([#66](https://github.com/Project-Colony/GitSpace/issues/66)) ([bab8d73](https://github.com/Project-Colony/GitSpace/commit/bab8d7362a41ca1595884f146a323fe3d95503e3))
+* **deps:** update the dependencies ([#68](https://github.com/Project-Colony/GitSpace/issues/68)) ([46f2c41](https://github.com/Project-Colony/GitSpace/commit/46f2c41ab19b7161d9890dd9fe61e61252c2a0a5))
+
 ## [0.2.3](https://github.com/Project-Colony/GitSpace/compare/v0.2.2...v0.2.3) (2026-12-25)
 
 
