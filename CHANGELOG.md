@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.2.5](https://github.com/Project-Colony/GitSpace/compare/v0.2.4...v0.2.5) (2027-01-01)
+
+
+### Fixes
+
+* **deps:** bump smallvec from 1.16.6 to 1.16.8 ([#71](https://github.com/Project-Colony/GitSpace/issues/71)) ([e7667be](https://github.com/Project-Colony/GitSpace/commit/e7667be012b0d1a1265fcee73d413b201df08b69))
+* **deps:** bump the cargo-minor group across 1 directory with 16 updates ([#76](https://github.com/Project-Colony/GitSpace/issues/76)) ([acc8447](https://github.com/Project-Colony/GitSpace/commit/acc8447d1b801c169444a416590148582618a8b1))
+* **deps:** bump zbus from 5.19.2 to 5.19.3 ([#73](https://github.com/Project-Colony/GitSpace/issues/73)) ([98f1eec](https://github.com/Project-Colony/GitSpace/commit/98f1eec47431e3a571c8fc31614c8b59228b170b))
+* **deps:** bump zbus_macros from 5.19.2 to 5.19.3 ([#74](https://github.com/Project-Colony/GitSpace/issues/74)) ([22f7700](https://github.com/Project-Colony/GitSpace/commit/22f77007c274ccfca6f287d5f2896025b49bc8fa))
+
 ## [0.2.4](https://github.com/Project-Colony/GitSpace/compare/v0.2.3...v0.2.4) (2026-12-31)
 
 
